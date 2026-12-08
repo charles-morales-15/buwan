@@ -1,6 +1,6 @@
 {
-  "version": "1.0.113",
-  "lastSaved": "2026-12-08T05:56:35.817Z",
+  "version": "1.0.114",
+  "lastSaved": "2026-12-08T06:37:42.091Z",
   "events": [
     {
       "title": "Upper",
@@ -58,6 +58,18 @@
           "allDay": false,
           "startTime": "16:00",
           "endTime": "18:00",
+          "categoryIds": [
+            "xms3gxu6gl0zn"
+          ],
+          "color": "#8E54D6",
+          "emoji": "💪"
+        },
+        "2026-12-08": {
+          "title": "Upper",
+          "location": "Anytime Fitness",
+          "allDay": false,
+          "startTime": "22:00",
+          "endTime": "00:00",
           "categoryIds": [
             "xms3gxu6gl0zn"
           ],
@@ -696,8 +708,20 @@
           "title": "Bath AM",
           "location": "Home",
           "allDay": false,
-          "startTime": "10:00",
-          "endTime": "11:00",
+          "startTime": "10:30",
+          "endTime": "11:30",
+          "categoryIds": [
+            "xms3gxu6gv3u6"
+          ],
+          "color": "#3E8FE0",
+          "emoji": "🚿"
+        },
+        "2026-12-10": {
+          "title": "Bath AM",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "15:00",
+          "endTime": "16:00",
           "categoryIds": [
             "xms3gxu6gv3u6"
           ],
@@ -749,7 +773,8 @@
         "2026-09-03",
         "2026-09-05",
         "2026-09-10",
-        "2026-11-02"
+        "2026-11-02",
+        "2026-12-07"
       ],
       "overrides": {
         "2026-08-13": {
@@ -943,6 +968,18 @@
           ],
           "color": "#8E54D6",
           "emoji": "🦵"
+        },
+        "2026-12-10": {
+          "title": "Cardio",
+          "location": "Anytime Fitness",
+          "allDay": false,
+          "startTime": "14:00",
+          "endTime": "15:00",
+          "categoryIds": [
+            "xms3gxu6gl0zn"
+          ],
+          "color": "#8E54D6",
+          "emoji": "🏃"
         }
       }
     },
@@ -2030,6 +2067,18 @@
           "allDay": false,
           "startTime": "08:00",
           "endTime": "08:30",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🍽️"
+        },
+        "2026-12-09": {
+          "title": "1st Meal",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "10:00",
+          "endTime": "10:30",
           "categoryIds": [
             "xms3gxu6gebeu"
           ],
@@ -5714,6 +5763,30 @@
           ],
           "color": "#4FA45B",
           "emoji": "🥛"
+        },
+        "2026-12-10": {
+          "title": "Creatine",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "13:00",
+          "endTime": "13:00",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🥛"
+        },
+        "2026-12-09": {
+          "title": "Creatine",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "10:00",
+          "endTime": "10:00",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🥛"
         }
       }
     },
@@ -6545,6 +6618,76 @@
       "color": "#F2A93B",
       "emoji": "🎄",
       "id": "xmxea50knh8jp",
+      "exceptions": [],
+      "overrides": {}
+    },
+    {
+      "title": "Meralco Xmas Party",
+      "location": "Sir Joey's Pad",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "categoryIds": [
+        "xms3gxu6gnm4j"
+      ],
+      "allDay": false,
+      "startTime": "18:00",
+      "endTime": "22:00",
+      "recurrence": {
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          4
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 10,
+        "weekOrdinal": 2,
+        "weekday": 4,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-10",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
+      },
+      "color": "#F2A93B",
+      "emoji": "🎄",
+      "id": "xmxeaf5j33rcl",
+      "exceptions": [],
+      "overrides": {}
+    },
+    {
+      "title": "Pansol Xmas Party",
+      "location": "Avant Apartments BGC",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "categoryIds": [
+        "xms3gxu6gnm4j"
+      ],
+      "allDay": false,
+      "startTime": "16:00",
+      "endTime": "00:00",
+      "recurrence": {
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          6
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 12,
+        "weekOrdinal": 2,
+        "weekday": 6,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-12",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
+      },
+      "color": "#F2A93B",
+      "emoji": "🎄",
+      "id": "xmxeal6d8vx5c",
       "exceptions": [],
       "overrides": {}
     }
