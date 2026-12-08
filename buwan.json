@@ -1,6 +1,6 @@
 {
-  "version": "1.0.119",
-  "lastSaved": "2026-12-08T09:43:05.482Z",
+  "version": "1.0.120",
+  "lastSaved": "2026-12-08T13:48:12.888Z",
   "events": [
     {
       "title": "Upper",
@@ -4556,6 +4556,18 @@
           "allDay": false,
           "startTime": "19:30",
           "endTime": "20:00",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🍽️"
+        },
+        "2026-12-08": {
+          "title": "2nd Meal",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "18:00",
+          "endTime": "18:30",
           "categoryIds": [
             "xms3gxu6gebeu"
           ],
