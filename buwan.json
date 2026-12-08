@@ -1,6 +1,6 @@
 {
-  "version": "1.0.117",
-  "lastSaved": "2026-12-08T07:26:11.816Z",
+  "version": "1.0.118",
+  "lastSaved": "2026-12-08T09:37:34.135Z",
   "events": [
     {
       "title": "Upper",
@@ -153,7 +153,9 @@
         "2026-10-27",
         "2026-10-28",
         "2026-11-02",
-        "2026-11-03"
+        "2026-11-03",
+        "2026-12-08",
+        "2026-12-13"
       ],
       "overrides": {
         "2026-08-07": {
@@ -722,6 +724,18 @@
           "allDay": false,
           "startTime": "15:00",
           "endTime": "16:00",
+          "categoryIds": [
+            "xms3gxu6gv3u6"
+          ],
+          "color": "#3E8FE0",
+          "emoji": "🚿"
+        },
+        "2026-12-08": {
+          "title": "Bath AM",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "15:30",
+          "endTime": "16:30",
           "categoryIds": [
             "xms3gxu6gv3u6"
           ],
@@ -1382,7 +1396,8 @@
         "2026-09-30",
         "2026-10-28",
         "2026-10-29",
-        "2026-11-02"
+        "2026-11-02",
+        "2026-12-08"
       ],
       "overrides": {
         "2026-08-06": {
@@ -2108,6 +2123,18 @@
           ],
           "color": "#4FA45B",
           "emoji": "🍽️"
+        },
+        "2026-12-08": {
+          "title": "1st Meal",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "15:00",
+          "endTime": "15:30",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🍽️"
         }
       }
     },
@@ -2157,7 +2184,8 @@
         "2026-08-30",
         "2026-09-05",
         "2026-10-28",
-        "2026-10-29"
+        "2026-10-29",
+        "2026-12-08"
       ],
       "overrides": {
         "2026-08-08": {
@@ -2418,6 +2446,18 @@
           "allDay": false,
           "startTime": "17:00",
           "endTime": "17:00",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🥤"
+        },
+        "2026-12-10": {
+          "title": "Protein",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "15:00",
+          "endTime": "15:00",
           "categoryIds": [
             "xms3gxu6gebeu"
           ],
@@ -5823,6 +5863,18 @@
           ],
           "color": "#4FA45B",
           "emoji": "🥛"
+        },
+        "2026-12-08": {
+          "title": "Creatine",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "20:00",
+          "endTime": "20:00",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🥛"
         }
       }
     },
@@ -5902,6 +5954,18 @@
           "allDay": false,
           "startTime": "03:00",
           "endTime": "12:00",
+          "categoryIds": [
+            "xms3gxu6g1tht"
+          ],
+          "color": "#E85C97",
+          "emoji": "🛌"
+        },
+        "2026-12-13": {
+          "title": "Sleep Time",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "03:00",
+          "endTime": "09:00",
           "categoryIds": [
             "xms3gxu6g1tht"
           ],
@@ -6115,6 +6179,18 @@
           "allDay": false,
           "startTime": "02:00",
           "endTime": "02:30",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🍽️"
+        },
+        "2026-12-09": {
+          "title": "4th Meal",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "01:00",
+          "endTime": "01:30",
           "categoryIds": [
             "xms3gxu6gebeu"
           ],
@@ -6724,6 +6800,186 @@
       "color": "#F2A93B",
       "emoji": "🎄",
       "id": "xmxeal6d8vx5c",
+      "exceptions": [],
+      "overrides": {}
+    },
+    {
+      "title": "Mpox Vaccine",
+      "location": "RITM Alabang",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "categoryIds": [
+        "xms4wersa2l3w"
+      ],
+      "allDay": false,
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "recurrence": {
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          2
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 15,
+        "weekOrdinal": 3,
+        "weekday": 2,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-15",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
+      },
+      "color": "#E24A4A",
+      "emoji": "💉",
+      "id": "xmxegi4o34nfs",
+      "exceptions": [],
+      "overrides": {}
+    },
+    {
+      "title": "Kel GF",
+      "location": "",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "categoryIds": [
+        "xms3gxu6gsrto"
+      ],
+      "allDay": false,
+      "startTime": "19:00",
+      "endTime": "00:00",
+      "recurrence": {
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          6
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 19,
+        "weekOrdinal": 3,
+        "weekday": 6,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-19",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
+      },
+      "color": "#64748B",
+      "emoji": "⚧️",
+      "id": "xmxegl54lcftj",
+      "exceptions": [],
+      "overrides": {}
+    },
+    {
+      "title": "Pansol Xmas Party",
+      "location": "Avant Apartments BGC",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "categoryIds": [
+        "xms3gxu6gnm4j"
+      ],
+      "allDay": false,
+      "startTime": "00:00",
+      "endTime": "11:00",
+      "recurrence": {
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          0
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 13,
+        "weekOrdinal": 2,
+        "weekday": 0,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-13",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
+      },
+      "color": "#F2A93B",
+      "emoji": "🎄",
+      "id": "xmxegn2p2tpzt",
+      "exceptions": [],
+      "overrides": {}
+    },
+    {
+      "title": "Tagay Xmas Party",
+      "location": "Ridgewood BGC",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "categoryIds": [
+        "xms3gxu6gnm4j"
+      ],
+      "allDay": false,
+      "startTime": "11:00",
+      "endTime": "17:00",
+      "recurrence": {
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          0
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 13,
+        "weekOrdinal": 2,
+        "weekday": 0,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-13",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
+      },
+      "color": "#F2A93B",
+      "emoji": "🎄",
+      "id": "xmxehxaza3h2l",
+      "exceptions": [],
+      "overrides": {}
+    },
+    {
+      "id": "xmxei88rgtrp6",
+      "title": "Bath PM",
+      "location": "Home",
+      "allDay": false,
+      "startTime": "00:00",
+      "endTime": "01:00",
+      "categoryIds": [
+        "xms3gxu6gv3u6"
+      ],
+      "color": "#3E8FE0",
+      "emoji": "🚿",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "recurrence": {
+        "type": "none"
+      },
+      "exceptions": [],
+      "overrides": {}
+    },
+    {
+      "id": "xmxei96eb04e1",
+      "title": "Protein",
+      "location": "Home",
+      "allDay": false,
+      "startTime": "01:30",
+      "endTime": "01:30",
+      "categoryIds": [
+        "xms3gxu6gebeu"
+      ],
+      "color": "#4FA45B",
+      "emoji": "🥤",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "recurrence": {
+        "type": "none"
+      },
       "exceptions": [],
       "overrides": {}
     }
