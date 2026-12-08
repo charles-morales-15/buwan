@@ -1,6 +1,6 @@
 {
-  "version": "1.0.115",
-  "lastSaved": "2026-12-08T06:50:22.035Z",
+  "version": "1.0.116",
+  "lastSaved": "2026-12-08T06:58:16.193Z",
   "events": [
     {
       "title": "Upper",
@@ -5992,8 +5992,8 @@
     {
       "title": "Chicken Breast",
       "location": "Home",
-      "startDate": "2026-10-27",
-      "endDate": "2026-10-27",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
       "categoryIds": [
         "xms3gxu6gebeu"
       ],
@@ -6004,16 +6004,16 @@
         "type": "daily",
         "interval": 1,
         "weekdays": [
-          2
+          1
         ],
         "dailyMode": "every",
         "monthlyMode": "dayOfMonth",
-        "dayOfMonth": 27,
-        "weekOrdinal": 4,
-        "weekday": 2,
+        "dayOfMonth": 14,
+        "weekOrdinal": 2,
+        "weekday": 1,
         "yearlyMode": "dayOfMonth",
-        "month": 9,
-        "rangeStart": "2026-10-27",
+        "month": 11,
+        "rangeStart": "2026-12-14",
         "endMode": "never",
         "endDate": "",
         "count": 10
