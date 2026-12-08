@@ -1,6 +1,6 @@
 {
-  "version": "1.0.112",
-  "lastSaved": "2026-11-03T17:32:05.095Z",
+  "version": "1.0.113",
+  "lastSaved": "2026-12-08T05:56:35.817Z",
   "events": [
     {
       "title": "Upper",
@@ -258,6 +258,18 @@
           "allDay": false,
           "startTime": "12:00",
           "endTime": "13:00",
+          "categoryIds": [
+            "xms3gxu6gr9xk"
+          ],
+          "color": "#9C6B4A",
+          "emoji": "🤸"
+        },
+        "2026-12-09": {
+          "title": "Mobility",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "09:00",
+          "endTime": "10:00",
           "categoryIds": [
             "xms3gxu6gr9xk"
           ],
@@ -674,6 +686,18 @@
           "allDay": false,
           "startTime": "15:30",
           "endTime": "16:30",
+          "categoryIds": [
+            "xms3gxu6gv3u6"
+          ],
+          "color": "#3E8FE0",
+          "emoji": "🚿"
+        },
+        "2026-12-09": {
+          "title": "Bath AM",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "10:00",
+          "endTime": "11:00",
           "categoryIds": [
             "xms3gxu6gv3u6"
           ],
@@ -5586,8 +5610,8 @@
     {
       "title": "Vit D + Omega-3",
       "location": "Home",
-      "startDate": "2026-10-19",
-      "endDate": "2026-10-19",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
       "categoryIds": [
         "xms4wersa2l3w"
       ],
@@ -5602,12 +5626,12 @@
         ],
         "dailyMode": "every",
         "monthlyMode": "dayOfMonth",
-        "dayOfMonth": 19,
+        "dayOfMonth": 21,
         "weekOrdinal": 3,
         "weekday": 1,
         "yearlyMode": "dayOfMonth",
-        "month": 9,
-        "rangeStart": "2026-10-19",
+        "month": 11,
+        "rangeStart": "2026-12-21",
         "endMode": "never",
         "endDate": "",
         "count": 10
@@ -5815,14 +5839,14 @@
     {
       "title": "Certification Review",
       "location": "Online",
-      "startDate": "2026-10-27",
-      "endDate": "2026-10-27",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
       "categoryIds": [
         "xms3gxu6g1cca"
       ],
       "allDay": false,
-      "startTime": "14:00",
-      "endTime": "16:00",
+      "startTime": "19:00",
+      "endTime": "21:00",
       "recurrence": {
         "type": "weekly",
         "interval": 1,
@@ -5835,12 +5859,12 @@
         ],
         "dailyMode": "every",
         "monthlyMode": "dayOfMonth",
-        "dayOfMonth": 27,
-        "weekOrdinal": 4,
-        "weekday": 2,
+        "dayOfMonth": 14,
+        "weekOrdinal": 2,
+        "weekday": 1,
         "yearlyMode": "dayOfMonth",
-        "month": 9,
-        "rangeStart": "2026-10-27",
+        "month": 11,
+        "rangeStart": "2026-12-14",
         "endMode": "byDate",
         "endDate": "2027-03-31",
         "count": 10
@@ -6488,6 +6512,41 @@
       },
       "exceptions": [],
       "overrides": {}
+    },
+    {
+      "title": "AI & Data Xmas Party",
+      "location": "Uptown Tower 2",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "categoryIds": [
+        "xms3gxu6gnm4j"
+      ],
+      "allDay": false,
+      "startTime": "12:00",
+      "endTime": "17:00",
+      "recurrence": {
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          3
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 9,
+        "weekOrdinal": 2,
+        "weekday": 3,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-09",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
+      },
+      "color": "#F2A93B",
+      "emoji": "🎄",
+      "id": "xmxea50knh8jp",
+      "exceptions": [],
+      "overrides": {}
     }
   ],
   "categories": [
@@ -6564,146 +6623,6 @@
     "filePath": "buwan.json"
   },
   "aiCache": {
-    "2026-09-07": {
-      "trivia": {
-        "fact": "George Edward Albert Krugers was a filmmaker active in the Dutch East Indies during the early 20th century. Born in Banda Neira, he migrated to Java in the 1920s and spent time in Surabaya before moving to Bandung. There, he worked with L. Heuveldorp on the colony's first feature film, Loetoeng Kasaroeng, before making his directorial debut in 1927 with Eulis Atjih. The following year, he established the Krugers Film Company; under this banner, he joined the Hajj in 1928 to produce Het Groote Mekka-Feest, considered the first documentary film about the pilgrimage.",
-        "v": 3,
-        "topic": "George Krugers",
-        "img": "https://upload.wikimedia.org/wikipedia/en/thumb/6/63/G_Krugers.jpg/960px-G_Krugers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/George_Krugers"
-      }
-    },
-    "2026-09-12": {
-      "trivia": {
-        "fact": "United States v. Moore, 486 F.2d 1139, was a case heard by the United States Court of Appeals for the District of Columbia Circuit in which the court ruled that narcotics addicts are not protected from prosecution for narcotics possession. Police officers investigating a drug trafficking ring found the defendant, Raymond Moore, in a hotel room with heroin capsules in his pocket; he was charged with narcotics possession. Moore claimed at trial and on appeal that his addiction to heroin forced him to possess and use drugs. He argued that because he did not have the free will to keep himself from possessing drugs, he should not be held criminally responsible. At trial, he was convicted and sentenced to six years in prison.",
-        "v": 3,
-        "topic": "United States v. Moore (1973)",
-        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/District_of_Columbia_Court_of_Appeals_Seal.svg/960px-District_of_Columbia_Court_of_Appeals_Seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/United_States_v._Moore_(1973)"
-      }
-    },
-    "2026-09-13": {
-      "trivia": {
-        "fact": "Rear-Admiral Sir Thomas Hardy was a British Royal Navy officer and politician. Having joined the navy sometime before 1688, Hardy was supported in his career by George Churchill, whom he served as first lieutenant during the Battle of Barfleur in 1692. Promoted to captain in 1693, Hardy served in the Channel Islands and off the coast of England until 1702, when he was given command of HMS Pembroke off the coast of Spain. He fought at the Battle of Cádiz, and subsequently discovered the location of the Franco-Spanish fleet through the intervention of his chaplain, which resulted in the Battle of Vigo Bay. Hardy was knighted for his services.",
-        "v": 3,
-        "topic": "Thomas Hardy (Royal Navy officer, died 1732)",
-        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sir_Thomas_Hardy_%28cropped%29.jpg/960px-Sir_Thomas_Hardy_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Thomas_Hardy_(Royal_Navy_officer%2C_died_1732)"
-      }
-    },
-    "2026-09-14": {
-      "trivia": {
-        "fact": "Melisende was the queen of Jerusalem from 1131 to 1152. She was the first female ruler of the Kingdom of Jerusalem and the first woman to hold a public office in the crusader kingdom. Her fame grew in her lifetime for her generous support of the various Christian communities in her kingdom. Contemporary chronicler William of Tyre praised her wisdom and abilities, while modern historians differ in their assessment.",
-        "v": 3,
-        "topic": "Melisende of Jerusalem",
-        "img": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Coronation_of_Melisende.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Melisende_of_Jerusalem"
-      }
-    },
-    "2026-09-15": {
-      "trivia": {
-        "fact": "Menches was an ancient Egyptian official who served as the village scribe of Kerkeosiris from before 119 until 110 BC. He lived during the Ptolemaic period, when a Greek dynasty ruled Egypt. He was also known by the Greek name Asclepiades and may have been descended from Greek settlers, although little is known of his personal life.",
-        "v": 3,
-        "topic": "Menches",
-        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Application_by_Menches_for_the_post_of_Komogrammateus.jpg/960px-Application_by_Menches_for_the_post_of_Komogrammateus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Menches"
-      }
-    },
-    "2026-09-16": {
-      "trivia": {
-        "fact": "Grace Anna Coolidge was first lady of the United States from 1923 to 1929 as the wife of the 30th president of the United States, Calvin Coolidge. She was previously the second lady of the United States from 1921 to 1923 and the first lady of Massachusetts from 1919 to 1921.",
-        "v": 3,
-        "topic": "Grace Coolidge",
-        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Mrs._Coolidge_LOC_%28crop2%29.jpg/960px-Mrs._Coolidge_LOC_%28crop2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Grace_Coolidge"
-      }
-    },
-    "2026-09-17": {
-      "trivia": {
-        "fact": "Eternal Blue is the debut studio album by the Canadian heavy metal band Spiritbox. It was released on September 17, 2021, through the band's label Pale Chord Records in partnership with Rise Records. Vocalist Courtney LaPlante and guitarist Mike Stringer formed Spiritbox in 2016 following their departure from Iwrestledabearonce. After revealing the project and releasing an extended play (EP) in 2017, Spiritbox began development on Eternal Blue in 2018. In the meantime, the band recorded several other singles that were compiled into a second EP in 2019. Their first full-length record was scheduled for an April 2020 release but development and promotion were initially halted due to the COVID-19 pandemic.",
-        "v": 3,
-        "topic": "Eternal Blue (album)",
-        "img": "https://upload.wikimedia.org/wikipedia/en/9/94/Spiritbox_EternalBlue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Eternal_Blue_(album)"
-      }
-    },
-    "2026-09-20": {
-      "trivia": {
-        "fact": "Misti is a volcano in the southern Peruvian Andes, rising above Arequipa, Peru's second-largest city. It has a steep conical profile and two nested summit craters. The inner crater contains an active lava plug or dome, pierced by vents that emit volcanic gases. The summit reaches 5822 m above sea level, on the rim of the outer crater. Snow covers the summit but does not persist, and there are no glaciers. The upper slopes are largely barren, while lower elevations support scrub and other bushy vegetation.",
-        "v": 3,
-        "topic": "Misti",
-        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Volcano_Misti%2C_Peru.jpg/960px-Volcano_Misti%2C_Peru.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Misti"
-      }
-    },
-    "2026-09-21": {
-      "trivia": {
-        "fact": "Early Netherlandish painting is the body of work by artists active in the Burgundian and Habsburg Netherlands during the 15th- and 16th-century Northern Renaissance period, once known as the Flemish Primitives. It flourished especially in the cities of Bruges, Ghent, Mechelen, Leuven, Tournai and Brussels, all in present-day Belgium. The period begins approximately with Robert Campin and Jan van Eyck in the 1420s and lasts at least until the death of Gerard David in 1523, although many scholars extend it to the beginning of the Dutch Revolt in 1566 or 1568 – Max J. Friedländer's acclaimed surveys run through Pieter Bruegel the Elder. Early Netherlandish painting coincides with the Early and High Italian Renaissance, but the early period is seen as an independent artistic evolution, separate from the Renaissance humanism that characterised developments in Italy. Beginning in the 1490s, as increasing numbers of Netherlandish and other Northern painters traveled to Italy, Renaissance ideals and painting styles were incorporated into northern painting. As a result, Early Netherlandish painters are often categorised as belonging to both the Northern Renaissance and the Late or International Gothic.",
-        "v": 3,
-        "topic": "Early Netherlandish painting",
-        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/960px-Van_Eyck_-_Arnolfini_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Early_Netherlandish_painting"
-      }
-    },
-    "2026-09-22": {
-      "trivia": {
-        "fact": "Mary Alison Frantz was an American archaeological photographer and Byzantine scholar. She was the official photographer of the excavations of the Agora of Athens, and a prolific photographer of ancient Greek sculpture, including the Parthenon frieze and works from the Temple of Zeus at Olympia.",
-        "v": 3,
-        "topic": "Alison Frantz",
-        "img": "https://upload.wikimedia.org/wikipedia/commons/9/95/Mary_Alison_Frantz%2C_Smith_College%2C_class_of_1924.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Alison_Frantz"
-      }
-    },
-    "2026-09-26": {
-      "trivia": {
-        "fact": "Kevin O'Halloran was an Australian freestyle swimmer of the 1950s who won a gold medal in the 4×200-metre freestyle relay at the 1956 Summer Olympics in Melbourne. The first Western Australian to win Olympic gold, O'Halloran learnt to swim in his home town of Katanning. He moved to Perth to attend secondary schooling at Guildford Grammar School, where he became more committed to swimming.",
-        "v": 3,
-        "topic": "Kevin O'Halloran",
-        "img": "https://upload.wikimedia.org/wikipedia/en/b/b5/Kevin_O%27Halloran.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Kevin_O'Halloran"
-      }
-    },
-    "2026-09-28": {
-      "trivia": {
-        "fact": "Genshin Impact is a 2020 action role-playing video game developed and published by miHoYo. It is distributed outside China by miHoYo's international subsidiary Cognosphere, also known as HoYoverse. At its core, the game features an anime-style open-world environment, an action-focused battle system consisting of elemental magic with character-switching, and a mythical main story. Genshin Impact is a free-to-play game monetized through gacha mechanics, which is updated regularly using the games as a service model. It was originally released for Android, iOS, PlayStation 4, and Windows, followed by the PlayStation 5 in 2021, and Xbox Series X/S in 2024. In China, a native port for HarmonyOS NEXT was released on September 2025. Support from PlayStation 4 was removed on April 2026.",
-        "v": 3,
-        "topic": "Genshin Impact",
-        "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5d/Genshin_Impact_logo.svg/960px-Genshin_Impact_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Genshin_Impact"
-      }
-    },
-    "2026-09-29": {
-      "trivia": {
-        "fact": "\"The Long and Winding Road\" is a song by the English rock band the Beatles from their 1970 album Let It Be. A piano ballad that reflected the Beatles' increasing bitterness towards each other, it was composed by Paul McCartney at his Scottish farm in 1968. As he was writing it, he \"imagined it was going to be done by someone like Ray Charles\".",
-        "v": 3,
-        "topic": "The Long and Winding Road",
-        "img": "https://upload.wikimedia.org/wikipedia/en/b/bf/The_long_and_winding_road.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/The_Long_and_Winding_Road"
-      }
-    },
-    "2026-09-30": {
-      "trivia": {
-        "fact": "A dam is a structure that impounds water or restricts its flow. Dams are classified into four basic types: gravity dams are massive structures made of concrete or masonry that rely on their weight to resist the force of impounded water; embankment dams are large earthworks consisting of rocks, clay, sand, soil, or gravel; buttress dams consist of a sloped, concrete face supported on the downstream side by a series of triangular buttresses; and arch dams use a curved concrete wall to transfer the weight of the water to the surrounding valley walls.",
-        "v": 3,
-        "topic": "Dam",
-        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Takato_Dam.jpg/960px-Takato_Dam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "source": "Wikipedia",
-        "link": "https://en.wikipedia.org/wiki/Dam"
-      }
-    },
     "2026-10-21": {
       "trivia": {
         "fact": "The Hongwu Emperor, personal name Zhu Yuanzhang, was the founding emperor of the Ming dynasty of China, reigning from 1368 to 1398.",
@@ -6905,6 +6824,42 @@
         "source": "Wikipedia",
         "link": "https://en.wikipedia.org/wiki/Anchoring_effect"
       }
+    },
+    "2026-12-08": {
+      "trivia": {
+        "v": 3,
+        "fact": "The Library of Alexandria in Alexandria, Egypt, was one of the largest and most significant libraries of the ancient world. The library was part of a larger research institution called the Mouseion, which was dedicated to the Muses, the nine goddesses of the arts. The idea of the library in Alexandria may have been proposed by Demetrius of Phalerum, an exiled Athenian statesman living in Alexandria, to Ptolemy I Soter, who may have established plans for the library, but the library itself was probably not built until the reign of his son Ptolemy II Philadelphus. The library quickly acquired many papyrus scrolls, owing largely to the Ptolemaic kings' aggressive and well-funded policies for procuring texts. It is unknown how many scrolls were housed at any given time at the Library of Alexandria, but estimates range from 40,000 to 700,000.",
+        "topic": "the Library of Alexandria",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ancientlibraryalex.jpg/330px-Ancientlibraryalex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Scientific American",
+        "link": "https://www.scientificamerican.com/search/?q=the%20Library%20of%20Alexandria"
+      },
+      "hist": {
+        "v": 3,
+        "year": 1864,
+        "text": "Pope Pius IX promulgates the encyclical Quanta cura and its appendix, the Syllabus of Errors, outlining the authority of the Catholic Church and condemning various liberal ideas.",
+        "extract": "Pope Pius IX was head of the Catholic Church from 16 June 1846 until his death in February 1878.",
+        "topic": "Pope_Pius_IX",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Pius_IX%2C_by_Adolphe_Braun%2C_1875.jpg/330px-Pius_IX%2C_by_Adolphe_Braun%2C_1875.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      "psyche": {
+        "term": "mindfulness meditation",
+        "topic": "mindfulness meditation",
+        "v": 3,
+        "snippet": "In clinical psychology and well-being, mindfulness is the cognitive skill of, or state reached by intentionally maintaining moment-by-moment awareness of bodily sensations, feelings, thoughts, and immediate surroundings with a non-judgmental or equanimous attitude, counteracting [the mind's] automatic rumination and cognitive elaborations on one's experiences. The term mindfulness derives from the Pali word sati, a significant element of Buddhist traditions, and it incorporates elements from Theravada, Chan, and Tibetan Buddhist meditation techniques.",
+        "img": null,
+        "source": "Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Mindfulness"
+      },
+      "mental": {
+        "name": "Obsessive-Compulsive Disorder",
+        "topic": "Obsessive–compulsive disorder",
+        "v": 3,
+        "snippet": "Obsessive–compulsive disorder (OCD) is a mental disorder in which an individual has intrusive thoughts and feels the need to perform certain behaviors (compulsions) repeatedly to relieve the distress caused by the obsession, to the extent where it impairs general function. OCD has been described since antiquity and has affected numerous notable historical and contemporary figures; understandings of it were historically rooted in religious beliefs.",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/OCD_Cycle.svg/330px-OCD_Cycle.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder"
+      }
     }
   },
   "feedSeen": {
@@ -6912,14 +6867,16 @@
       "self-compassion",
       "learned helplessness",
       "psychological reactance",
-      "anchoring bias"
+      "anchoring bias",
+      "mindfulness meditation"
     ],
     "psyche": [],
     "mentalTerms": [
       "Post-Traumatic Growth",
       "Seasonal Affective (MDD, seasonal pattern)",
       "Social Anxiety",
-      "Narcolepsy"
+      "Narcolepsy",
+      "Obsessive-Compulsive Disorder"
     ],
     "mental": [],
     "histSeen": [
@@ -6927,12 +6884,14 @@
       "Pittsburgh_synagogue_shooting",
       "2023_Rugby_World_Cup_final",
       "Lion_Air_Flight_610",
-      "John_Willis_Menard"
+      "John_Willis_Menard",
+      "Pope_Pius_IX"
     ],
     "triviaTerms": [
       "the steam engine",
       "penicillin",
-      "plate tectonics"
+      "plate tectonics",
+      "the Library of Alexandria"
     ]
   }
 }
