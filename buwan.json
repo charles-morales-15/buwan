@@ -1,6 +1,6 @@
 {
-  "version": "1.0.120",
-  "lastSaved": "2026-12-08T13:48:12.888Z",
+  "version": "1.0.121",
+  "lastSaved": "2026-12-08T19:01:40.712Z",
   "events": [
     {
       "title": "Upper",
@@ -37,7 +37,8 @@
       "exceptions": [
         "2026-08-17",
         "2026-08-24",
-        "2026-10-27"
+        "2026-10-27",
+        "2026-12-08"
       ],
       "overrides": {
         "2026-08-10": {
@@ -58,18 +59,6 @@
           "allDay": false,
           "startTime": "16:00",
           "endTime": "18:00",
-          "categoryIds": [
-            "xms3gxu6gl0zn"
-          ],
-          "color": "#8E54D6",
-          "emoji": "💪"
-        },
-        "2026-12-08": {
-          "title": "Upper",
-          "location": "Anytime Fitness",
-          "allDay": false,
-          "startTime": "22:00",
-          "endTime": "00:00",
           "categoryIds": [
             "xms3gxu6gl0zn"
           ],
@@ -5983,6 +5972,18 @@
           ],
           "color": "#E85C97",
           "emoji": "🛌"
+        },
+        "2026-12-09": {
+          "title": "Sleep Time",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "05:00",
+          "endTime": "09:00",
+          "categoryIds": [
+            "xms3gxu6g1tht"
+          ],
+          "color": "#E85C97",
+          "emoji": "🛌"
         }
       }
     },
@@ -6147,7 +6148,9 @@
       "color": "#4FA45B",
       "emoji": "🍽️",
       "id": "xmvo3mnjx3evk",
-      "exceptions": [],
+      "exceptions": [
+        "2026-12-09"
+      ],
       "overrides": {
         "2026-10-28": {
           "title": "4th Meal",
@@ -6191,18 +6194,6 @@
           "allDay": false,
           "startTime": "02:00",
           "endTime": "02:30",
-          "categoryIds": [
-            "xms3gxu6gebeu"
-          ],
-          "color": "#4FA45B",
-          "emoji": "🍽️"
-        },
-        "2026-12-09": {
-          "title": "4th Meal",
-          "location": "Home",
-          "allDay": false,
-          "startTime": "01:00",
-          "endTime": "01:30",
           "categoryIds": [
             "xms3gxu6gebeu"
           ],
@@ -6960,8 +6951,8 @@
       "title": "Bath PM",
       "location": "Home",
       "allDay": false,
-      "startTime": "00:00",
-      "endTime": "01:00",
+      "startTime": "03:00",
+      "endTime": "03:03",
       "categoryIds": [
         "xms3gxu6gv3u6"
       ],
@@ -6970,7 +6961,22 @@
       "startDate": "2026-12-09",
       "endDate": "2026-12-09",
       "recurrence": {
-        "type": "none"
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          3
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 9,
+        "weekOrdinal": 2,
+        "weekday": 3,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-09",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
       },
       "exceptions": [],
       "overrides": {}
@@ -6980,13 +6986,48 @@
       "title": "Protein",
       "location": "Home",
       "allDay": false,
-      "startTime": "01:30",
-      "endTime": "01:30",
+      "startTime": "03:00",
+      "endTime": "03:00",
       "categoryIds": [
         "xms3gxu6gebeu"
       ],
       "color": "#4FA45B",
       "emoji": "🥤",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "recurrence": {
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          3
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 9,
+        "weekOrdinal": 2,
+        "weekday": 3,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-09",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
+      },
+      "exceptions": [],
+      "overrides": {}
+    },
+    {
+      "id": "xmxf29xqfnkzm",
+      "title": "Upper",
+      "location": "Anytime Fitness",
+      "allDay": false,
+      "startTime": "00:00",
+      "endTime": "02:30",
+      "categoryIds": [
+        "xms3gxu6gl0zn"
+      ],
+      "color": "#8E54D6",
+      "emoji": "💪",
       "startDate": "2026-12-09",
       "endDate": "2026-12-09",
       "recurrence": {
@@ -7307,6 +7348,42 @@
         "source": "Wikipedia",
         "link": "https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder"
       }
+    },
+    "2026-12-09": {
+      "hist": {
+        "v": 3,
+        "year": 1872,
+        "text": "In Louisiana, P. B. S. Pinchback becomes the first African American governor of a U.S. state following the impeachment of Henry C. Warmoth.",
+        "extract": "Louisiana is a state in the Deep South and South Central regions of the United States. It is bordered by Texas to the west, Arkansas to the north, and Mississippi to the east. Of the 50 U.S. states, it ranks 31st in area and 25th in population, with roughly 4.6 million residents. Reflecting its French heritage, Louisiana is the only U.S. state with political subdivisions termed parishes, which are equivalent to counties, making it one of only two U.S. states not subdivided into counties. Baton Rouge is the state's capital, and New Orleans, a French Louisiana region, is its most populous city with a population of about 363,000 people. Louisiana has a coastline with the Gulf of Mexico to the south; a large part of its eastern boundary is demarcated by the Mississippi River; and the mouth of the Mississippi or delta defines much of its lower topography.",
+        "topic": "Louisiana",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Flag_of_Louisiana.svg/330px-Flag_of_Louisiana.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      "trivia": {
+        "v": 3,
+        "fact": "Absolute zero is the theoretically coldest temperature, a state at which a system's internal energy, and in ideal cases entropy, reach their minimum values. The Kelvin scale is defined so that absolute zero is 0 Kelvin, equivalent to −273.15 °C on the Celsius scale, and −459.67 °F on the Fahrenheit scale. The Kelvin and Rankine temperature scales set their zero points at absolute zero by definition. This limit can be estimated by extrapolating the ideal gas law to the temperature at which the volume or pressure of a classical gas becomes zero.",
+        "topic": "absolute zero",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/CelsiusKelvin.svg/330px-CelsiusKelvin.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Science (AAAS)",
+        "link": "https://www.science.org/action/doSearch?AllField=absolute%20zero"
+      },
+      "mental": {
+        "name": "Delusional Disorder",
+        "topic": "Delusional disorder",
+        "v": 3,
+        "snippet": "Delusional disorder is a mental disorder in which a person has delusions, but with no accompanying prominent hallucinations, thought disorder, mood disorder, or significant flattening of affect. Delusions are a specific symptom of psychosis. Delusions can be bizarre or non-bizarre in content; non-bizarre delusions are fixed false beliefs that involve situations that could occur in real life, such as being harmed or poisoned. Apart from their delusion or delusions, people with delusional disorder may continue to socialize and function in a normal manner and their behavior may not necessarily seem odd. However, the preoccupation with delusional ideas can be disruptive to their overall lives.",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Th%C3%A9odore_G%C3%A9ricault_-_Man_with_Delusions_of_Military_Command_-_WGA08633.jpg/330px-Th%C3%A9odore_G%C3%A9ricault_-_Man_with_Delusions_of_Military_Command_-_WGA08633.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Delusional_disorder"
+      },
+      "psyche": {
+        "term": "emotional regulation",
+        "topic": "emotional regulation",
+        "v": 3,
+        "snippet": "The self-regulation of emotion or emotion regulation is the ability to respond to the ongoing experience with the range of emotions in a manner that is socially tolerable and sufficiently flexible to permit spontaneous reactions as well as the ability to delay spontaneous reactions as needed. It can also be defined as extrinsic and intrinsic processes responsible for monitoring, evaluating, and modifying emotional reactions. The self-regulation of emotion belongs to the broader set of emotion regulation processes, which includes both the regulation of one's own feelings and the regulation of other people's feelings.",
+        "img": null,
+        "source": "Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Emotional_self-regulation"
+      }
     }
   },
   "feedSeen": {
@@ -7315,7 +7392,8 @@
       "learned helplessness",
       "psychological reactance",
       "anchoring bias",
-      "mindfulness meditation"
+      "mindfulness meditation",
+      "emotional regulation"
     ],
     "psyche": [],
     "mentalTerms": [
@@ -7323,7 +7401,8 @@
       "Seasonal Affective (MDD, seasonal pattern)",
       "Social Anxiety",
       "Narcolepsy",
-      "Obsessive-Compulsive Disorder"
+      "Obsessive-Compulsive Disorder",
+      "Delusional Disorder"
     ],
     "mental": [],
     "histSeen": [
@@ -7332,13 +7411,15 @@
       "2023_Rugby_World_Cup_final",
       "Lion_Air_Flight_610",
       "John_Willis_Menard",
-      "Pope_Pius_IX"
+      "Pope_Pius_IX",
+      "Louisiana"
     ],
     "triviaTerms": [
       "the steam engine",
       "penicillin",
       "plate tectonics",
-      "the Library of Alexandria"
+      "the Library of Alexandria",
+      "absolute zero"
     ]
   }
 }
