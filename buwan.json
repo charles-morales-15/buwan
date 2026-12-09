@@ -1,6 +1,6 @@
 {
-  "version": "1.0.121",
-  "lastSaved": "2026-12-08T19:01:40.712Z",
+  "version": "1.0.122",
+  "lastSaved": "2026-12-09T15:33:47.446Z",
   "events": [
     {
       "title": "Upper",
@@ -1124,7 +1124,8 @@
       "exceptions": [
         "2026-08-19",
         "2026-09-02",
-        "2026-09-09"
+        "2026-09-09",
+        "2026-12-09"
       ],
       "overrides": {
         "2026-08-12": {
@@ -1162,18 +1163,6 @@
           ],
           "color": "#8E54D6",
           "emoji": "💪"
-        },
-        "2026-12-09": {
-          "title": "Lower",
-          "location": "Anytime Fitness",
-          "allDay": false,
-          "startTime": "15:00",
-          "endTime": "17:00",
-          "categoryIds": [
-            "xms3gxu6gl0zn"
-          ],
-          "color": "#8E54D6",
-          "emoji": "🦵"
         }
       }
     },
@@ -6149,7 +6138,8 @@
       "emoji": "🍽️",
       "id": "xmvo3mnjx3evk",
       "exceptions": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "overrides": {
         "2026-10-28": {
