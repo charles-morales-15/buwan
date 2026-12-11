@@ -1,6 +1,6 @@
 {
-  "version": "1.0.122",
-  "lastSaved": "2026-12-09T15:33:47.446Z",
+  "version": "1.0.123",
+  "lastSaved": "2026-12-11T15:08:27.259Z",
   "events": [
     {
       "title": "Upper",
@@ -144,7 +144,9 @@
         "2026-11-02",
         "2026-11-03",
         "2026-12-08",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-10",
+        "2026-12-11"
       ],
       "overrides": {
         "2026-08-07": {
@@ -730,6 +732,18 @@
           ],
           "color": "#3E8FE0",
           "emoji": "🚿"
+        },
+        "2026-12-11": {
+          "title": "Bath AM",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "15:00",
+          "endTime": "16:00",
+          "categoryIds": [
+            "xms3gxu6gv3u6"
+          ],
+          "color": "#3E8FE0",
+          "emoji": "🚿"
         }
       }
     },
@@ -973,11 +987,11 @@
           "emoji": "🦵"
         },
         "2026-12-10": {
-          "title": "Cardio",
-          "location": "Anytime Fitness",
+          "title": "50th - 8th Floor",
+          "location": "Fire Exit",
           "allDay": false,
-          "startTime": "14:00",
-          "endTime": "15:00",
+          "startTime": "15:30",
+          "endTime": "15:45",
           "categoryIds": [
             "xms3gxu6gl0zn"
           ],
@@ -1252,6 +1266,18 @@
           ],
           "color": "#8E54D6",
           "emoji": "🤜"
+        },
+        "2026-12-11": {
+          "title": "Push",
+          "location": "Anytime Fitness",
+          "allDay": false,
+          "startTime": "23:30",
+          "endTime": "00:00",
+          "categoryIds": [
+            "xms3gxu6gl0zn"
+          ],
+          "color": "#8E54D6",
+          "emoji": "🤜"
         }
       }
     },
@@ -1375,7 +1401,8 @@
         "2026-10-28",
         "2026-10-29",
         "2026-11-02",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "overrides": {
         "2026-08-06": {
@@ -1684,18 +1711,6 @@
           "allDay": false,
           "startTime": "22:30",
           "endTime": "23:00",
-          "categoryIds": [
-            "xms3gxu6gv3u6"
-          ],
-          "color": "#3E8FE0",
-          "emoji": "🚿"
-        },
-        "2026-12-10": {
-          "title": "Bath PM",
-          "location": "Home",
-          "allDay": false,
-          "startTime": "23:00",
-          "endTime": "00:00",
           "categoryIds": [
             "xms3gxu6gv3u6"
           ],
@@ -2113,6 +2128,18 @@
           ],
           "color": "#4FA45B",
           "emoji": "🍽️"
+        },
+        "2026-12-11": {
+          "title": "1st Meal",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "16:00",
+          "endTime": "16:30",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🍽️"
         }
       }
     },
@@ -2163,7 +2190,8 @@
         "2026-09-05",
         "2026-10-28",
         "2026-10-29",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "overrides": {
         "2026-08-08": {
@@ -2424,18 +2452,6 @@
           "allDay": false,
           "startTime": "17:00",
           "endTime": "17:00",
-          "categoryIds": [
-            "xms3gxu6gebeu"
-          ],
-          "color": "#4FA45B",
-          "emoji": "🥤"
-        },
-        "2026-12-10": {
-          "title": "Protein",
-          "location": "Home",
-          "allDay": false,
-          "startTime": "15:00",
-          "endTime": "15:00",
           "categoryIds": [
             "xms3gxu6gebeu"
           ],
@@ -5834,8 +5850,8 @@
           "title": "Creatine",
           "location": "Home",
           "allDay": false,
-          "startTime": "13:00",
-          "endTime": "13:00",
+          "startTime": "23:00",
+          "endTime": "23:00",
           "categoryIds": [
             "xms3gxu6gebeu"
           ],
@@ -5860,6 +5876,18 @@
           "allDay": false,
           "startTime": "20:00",
           "endTime": "20:00",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🥛"
+        },
+        "2026-12-11": {
+          "title": "Creatine",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "23:00",
+          "endTime": "23:00",
           "categoryIds": [
             "xms3gxu6gebeu"
           ],
@@ -6139,7 +6167,8 @@
       "id": "xmvo3mnjx3evk",
       "exceptions": [
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "overrides": {
         "2026-10-28": {
@@ -6229,7 +6258,8 @@
       "emoji": "💻",
       "id": "xmvo4f57ea8gm",
       "exceptions": [
-        "2026-11-02"
+        "2026-11-02",
+        "2026-12-10"
       ],
       "overrides": {
         "2026-10-27": {
@@ -6238,6 +6268,18 @@
           "allDay": false,
           "startTime": "22:00",
           "endTime": "00:00",
+          "categoryIds": [
+            "xms4wp6k79qsc"
+          ],
+          "color": "#3A4250",
+          "emoji": "💻"
+        },
+        "2026-12-11": {
+          "title": "Work",
+          "location": "Online",
+          "allDay": false,
+          "startTime": "13:00",
+          "endTime": "17:00",
           "categoryIds": [
             "xms4wp6k79qsc"
           ],
@@ -7374,6 +7416,34 @@
         "source": "Wikipedia",
         "link": "https://en.wikipedia.org/wiki/Emotional_self-regulation"
       }
+    },
+    "2026-12-11": {
+      "hist": {
+        "v": 3,
+        "year": 1816,
+        "text": "Indiana becomes the 19th U.S. state.",
+        "extract": "Indiana is a state in the Midwestern region of the United States. It borders Lake Michigan to the northwest, Michigan to the north and northeast, Ohio to the east, the Ohio River and Kentucky to the south and southeast, and the Wabash River and Illinois to the west. Nicknamed \"the Hoosier State\", Indiana is the 38th-largest by area and the 17th-most populous of the 50 states. The state's capital and largest city is Indianapolis. Indiana was admitted to the Union as the 19th state on December 11, 1816.",
+        "topic": "Indiana",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Flag_of_Indiana.svg/330px-Flag_of_Indiana.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      "psyche": {
+        "term": "working memory",
+        "topic": "working memory",
+        "v": 3,
+        "snippet": "Working memory is a cognitive system with a limited capacity that can hold information temporarily. It is important for reasoning and the guidance of decision-making and behavior. Working memory is often used synonymously with short-term memory, but some theorists consider the two forms of memory distinct, assuming that working memory allows for the manipulation of stored information, whereas short-term memory only refers to the short-term storage of information. Working memory is a theoretical concept central to cognitive psychology, neuropsychology, and neuroscience.",
+        "img": null,
+        "source": "Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Working_memory"
+      },
+      "mental": {
+        "name": "Somatic Symptom Disorder",
+        "topic": "Somatic symptom disorder",
+        "v": 3,
+        "snippet": "Somatic symptom disorder (SSD) is a mental disorder characterized by an excessive focus on physical symptoms—such as pain or shortness of breath—that cause significant distress or impairment. Individuals with SSD experience disproportionate thoughts, emotions, and behaviors related to their symptoms. The symptoms themselves are not deliberately produced or feigned, and their underlying cause—whether organic, psychogenic or unexplained—is irrelevant to the diagnosis.",
+        "img": null,
+        "source": "Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Somatic_symptom_disorder"
+      }
     }
   },
   "feedSeen": {
@@ -7383,7 +7453,8 @@
       "psychological reactance",
       "anchoring bias",
       "mindfulness meditation",
-      "emotional regulation"
+      "emotional regulation",
+      "working memory"
     ],
     "psyche": [],
     "mentalTerms": [
@@ -7392,7 +7463,8 @@
       "Social Anxiety",
       "Narcolepsy",
       "Obsessive-Compulsive Disorder",
-      "Delusional Disorder"
+      "Delusional Disorder",
+      "Somatic Symptom Disorder"
     ],
     "mental": [],
     "histSeen": [
@@ -7402,7 +7474,8 @@
       "Lion_Air_Flight_610",
       "John_Willis_Menard",
       "Pope_Pius_IX",
-      "Louisiana"
+      "Louisiana",
+      "Indiana"
     ],
     "triviaTerms": [
       "the steam engine",
