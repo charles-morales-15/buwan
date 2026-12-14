@@ -1,6 +1,6 @@
 {
-  "version": "1.0.123",
-  "lastSaved": "2026-12-11T15:08:27.259Z",
+  "version": "1.0.124",
+  "lastSaved": "2026-12-14T05:37:24.593Z",
   "events": [
     {
       "title": "Upper",
@@ -6001,6 +6001,18 @@
           ],
           "color": "#E85C97",
           "emoji": "🛌"
+        },
+        "2026-12-14": {
+          "title": "Sleep Time",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "03:00",
+          "endTime": "07:00",
+          "categoryIds": [
+            "xms3gxu6g1tht"
+          ],
+          "color": "#E85C97",
+          "emoji": "🛌"
         }
       }
     },
@@ -7067,6 +7079,41 @@
       },
       "exceptions": [],
       "overrides": {}
+    },
+    {
+      "title": "Visa Requirements",
+      "location": "Chinese Embassy",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "categoryIds": [
+        "xms3gxu6g57al"
+      ],
+      "allDay": false,
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "recurrence": {
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          1
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 14,
+        "weekOrdinal": 2,
+        "weekday": 1,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-14",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
+      },
+      "color": "#3F5FD6",
+      "emoji": "📁",
+      "id": "xmxj4hffk2d6d",
+      "exceptions": [],
+      "overrides": {}
     }
   ],
   "categories": [
@@ -7444,6 +7491,25 @@
         "source": "Wikipedia",
         "link": "https://en.wikipedia.org/wiki/Somatic_symptom_disorder"
       }
+    },
+    "2026-12-14": {
+      "hist": {
+        "v": 3,
+        "year": 1896,
+        "text": "The Glasgow Underground Railway is opened by the Glasgow District Subway Company.",
+        "extract": "The Glasgow Subway is an underground light metro system in Glasgow, Scotland. Opened on 14 December 1896, it is the third-oldest underground metro system in the world; after the Metropolitan Railway in London (1863) and the Budapest Metro (1896). It is also one of the very few railways in the world with a track running gauge of 4 ft. Originally a cable railway, the subway was later electrified, but the double-track circular line has never been expanded. The line was originally known as the Glasgow District Subway, and was thus the first mass transit system to be known as a \"subway\"; it was later renamed Glasgow Subway Railway. In 1936 it was renamed the Glasgow Underground, though many Glaswegians continued to refer to the network as \"the Subway\". In 2003, the name \"Subway\" was officially readopted by its operator, Strathclyde Partnership for Transport (SPT).",
+        "topic": "Glasgow_Subway",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glasgow_Subway.svg/330px-Glasgow_Subway.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      "mental": {
+        "name": "Generalized Anxiety Disorder",
+        "topic": "Generalized anxiety disorder",
+        "v": 3,
+        "snippet": "Generalized anxiety disorder (GAD) is an anxiety disorder characterized by excessive, uncontrollable, and often irrational worry about events or activities. Worry often interferes with daily functioning. Individuals with GAD are often, but not necessarily, overly concerned about everyday matters such as health, finances, death, family, relationship concerns, or work difficulties. Symptoms may include excessive worry, restlessness, trouble sleeping, exhaustion, irritability, sweating, and trembling.",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg/330px-Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Generalized_anxiety_disorder"
+      }
     }
   },
   "feedSeen": {
@@ -7464,7 +7530,8 @@
       "Narcolepsy",
       "Obsessive-Compulsive Disorder",
       "Delusional Disorder",
-      "Somatic Symptom Disorder"
+      "Somatic Symptom Disorder",
+      "Generalized Anxiety Disorder"
     ],
     "mental": [],
     "histSeen": [
@@ -7475,7 +7542,8 @@
       "John_Willis_Menard",
       "Pope_Pius_IX",
       "Louisiana",
-      "Indiana"
+      "Indiana",
+      "Glasgow_Subway"
     ],
     "triviaTerms": [
       "the steam engine",
