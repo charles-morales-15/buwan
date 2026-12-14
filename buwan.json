@@ -1,6 +1,6 @@
 {
-  "version": "1.0.124",
-  "lastSaved": "2026-12-14T05:37:24.593Z",
+  "version": "1.0.125",
+  "lastSaved": "2026-12-14T05:40:01.972Z",
   "events": [
     {
       "title": "Upper",
@@ -146,7 +146,8 @@
         "2026-12-08",
         "2026-12-13",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "overrides": {
         "2026-08-07": {
@@ -6180,7 +6181,8 @@
       "exceptions": [
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "overrides": {
         "2026-10-28": {
@@ -7090,7 +7092,7 @@
       ],
       "allDay": false,
       "startTime": "08:00",
-      "endTime": "12:00",
+      "endTime": "09:30",
       "recurrence": {
         "type": "none",
         "interval": 1,
@@ -7112,6 +7114,41 @@
       "color": "#3F5FD6",
       "emoji": "📁",
       "id": "xmxj4hffk2d6d",
+      "exceptions": [],
+      "overrides": {}
+    },
+    {
+      "title": "Mac Andrei W (Woodlands)",
+      "location": "Condo",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "categoryIds": [
+        "xms3gxu6gsrto"
+      ],
+      "allDay": false,
+      "startTime": "00:30",
+      "endTime": "02:30",
+      "recurrence": {
+        "type": "none",
+        "interval": 1,
+        "weekdays": [
+          1
+        ],
+        "dailyMode": "every",
+        "monthlyMode": "dayOfMonth",
+        "dayOfMonth": 14,
+        "weekOrdinal": 2,
+        "weekday": 1,
+        "yearlyMode": "dayOfMonth",
+        "month": 11,
+        "rangeStart": "2026-12-14",
+        "endMode": "never",
+        "endDate": "",
+        "count": 10
+      },
+      "color": "#64748B",
+      "emoji": "🍆",
+      "id": "xmxmuekhhmi63",
       "exceptions": [],
       "overrides": {}
     }
