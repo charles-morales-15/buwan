@@ -1,6 +1,6 @@
 {
-  "version": "1.0.126",
-  "lastSaved": "2026-12-14T15:27:36.307Z",
+  "version": "1.0.127",
+  "lastSaved": "2026-12-15T12:43:54.877Z",
   "events": [
     {
       "title": "Upper",
@@ -59,6 +59,18 @@
           "allDay": false,
           "startTime": "16:00",
           "endTime": "18:00",
+          "categoryIds": [
+            "xms3gxu6gl0zn"
+          ],
+          "color": "#8E54D6",
+          "emoji": "💪"
+        },
+        "2026-12-15": {
+          "title": "Upper",
+          "location": "Anytime Fitness",
+          "allDay": false,
+          "startTime": "23:00",
+          "endTime": "00:00",
           "categoryIds": [
             "xms3gxu6gl0zn"
           ],
@@ -147,7 +159,8 @@
         "2026-12-13",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "overrides": {
         "2026-08-07": {
@@ -735,6 +748,18 @@
           "emoji": "🚿"
         },
         "2026-12-11": {
+          "title": "Bath AM",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "15:00",
+          "endTime": "16:00",
+          "categoryIds": [
+            "xms3gxu6gv3u6"
+          ],
+          "color": "#3E8FE0",
+          "emoji": "🚿"
+        },
+        "2026-12-15": {
           "title": "Bath AM",
           "location": "Home",
           "allDay": false,
@@ -1403,7 +1428,8 @@
         "2026-10-29",
         "2026-11-02",
         "2026-12-08",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-15"
       ],
       "overrides": {
         "2026-08-06": {
@@ -4568,6 +4594,18 @@
           ],
           "color": "#4FA45B",
           "emoji": "🍽️"
+        },
+        "2026-12-15": {
+          "title": "2nd Meal",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "19:00",
+          "endTime": "19:30",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🍽️"
         }
       }
     },
@@ -5894,6 +5932,18 @@
           ],
           "color": "#4FA45B",
           "emoji": "🥛"
+        },
+        "2026-12-15": {
+          "title": "Creatine",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "20:00",
+          "endTime": "20:00",
+          "categoryIds": [
+            "xms3gxu6gebeu"
+          ],
+          "color": "#4FA45B",
+          "emoji": "🥛"
         }
       }
     },
@@ -6014,6 +6064,18 @@
           ],
           "color": "#E85C97",
           "emoji": "🛌"
+        },
+        "2026-12-15": {
+          "title": "Sleep Time",
+          "location": "Home",
+          "allDay": false,
+          "startTime": "03:00",
+          "endTime": "08:00",
+          "categoryIds": [
+            "xms3gxu6g1tht"
+          ],
+          "color": "#E85C97",
+          "emoji": "🛌"
         }
       }
     },
@@ -6092,9 +6154,23 @@
         "2026-10-27",
         "2026-10-28",
         "2026-10-29",
-        "2026-11-02"
+        "2026-11-02",
+        "2026-12-14"
       ],
-      "overrides": {}
+      "overrides": {
+        "2026-12-15": {
+          "title": "Certification Review",
+          "location": "Online",
+          "allDay": false,
+          "startTime": "20:30",
+          "endTime": "23:00",
+          "categoryIds": [
+            "xms3gxu6g1cca"
+          ],
+          "color": "#EE7A30",
+          "emoji": "📕"
+        }
+      }
     },
     {
       "title": "Chicken Breast",
@@ -7151,6 +7227,26 @@
       "id": "xmxmuekhhmi63",
       "exceptions": [],
       "overrides": {}
+    },
+    {
+      "id": "xmxoox3neg06s",
+      "title": "Bath PM",
+      "location": "Home",
+      "allDay": false,
+      "startTime": "01:00",
+      "endTime": "02:00",
+      "categoryIds": [
+        "xms3gxu6gv3u6"
+      ],
+      "color": "#3E8FE0",
+      "emoji": "🚿",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "recurrence": {
+        "type": "none"
+      },
+      "exceptions": [],
+      "overrides": {}
     }
   ],
   "categories": [
@@ -7547,6 +7643,34 @@
         "source": "Wikipedia",
         "link": "https://en.wikipedia.org/wiki/Generalized_anxiety_disorder"
       }
+    },
+    "2026-12-15": {
+      "hist": {
+        "v": 3,
+        "year": 1893,
+        "text": "Symphony No. 9 (\"From the New World\" a.k.a. the \"New World Symphony\") by Antonín Dvořák premieres in a public afternoon rehearsal at Carnegie Hall in New York City, followed by a concert premiere on the evening of December 16.",
+        "extract": "The Symphony No. 9 in E minor, \"From the New World\", Op. 95, B. 178, also known as the New World Symphony, was composed by Antonín Dvořák in 1893 while he was the director of the National Conservatory of Music of America from 1892 to 1895. It premiered in New York City on December 16, 1893. It is one of the most popular of all symphonies. In older literature and recordings, this symphony was – as for its first publication – numbered as Symphony No. 5.",
+        "topic": "Symphony_No._9_(Dvořák)",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_title_page_of_the_autograph_score_of_Dvo%C5%99%C3%A1k%27s_ninth_symphony.jpg/330px-The_title_page_of_the_autograph_score_of_Dvo%C5%99%C3%A1k%27s_ninth_symphony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      "psyche": {
+        "term": "Zeigarnik effect",
+        "topic": "Zeigarnik effect",
+        "v": 3,
+        "snippet": "In psychology, the Zeigarnik effect postulates that people remember unfinished or interrupted tasks better than completed tasks. In Gestalt psychology, the Zeigarnik effect has been used to demonstrate the general presence of Gestalt phenomena: not just appearing as perceptual effects, but also present in cognition.",
+        "img": null,
+        "source": "Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Zeigarnik_effect"
+      },
+      "mental": {
+        "name": "Dissociative Identity Disorder",
+        "topic": "Dissociative identity disorder",
+        "v": 3,
+        "snippet": "Dissociative identity disorder (DID), previously known as multiple personality disorder (MPD), is a dissociative disorder characterized by the presence of at least two personality states or \"alters\". The diagnosis is controversial and remains disputed. Proponents of DID support the trauma model, viewing the disorder as an organic response to severe childhood trauma. Critics of the trauma model support the sociogenic model of DID as a societal construct and learned behavior used to express distress; developed through iatrogenesis in therapy, cultural beliefs, and exposure to the behavior in media or online.",
+        "img": null,
+        "source": "Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Dissociative_identity_disorder"
+      }
     }
   },
   "feedSeen": {
@@ -7557,7 +7681,8 @@
       "anchoring bias",
       "mindfulness meditation",
       "emotional regulation",
-      "working memory"
+      "working memory",
+      "Zeigarnik effect"
     ],
     "psyche": [],
     "mentalTerms": [
@@ -7568,7 +7693,8 @@
       "Obsessive-Compulsive Disorder",
       "Delusional Disorder",
       "Somatic Symptom Disorder",
-      "Generalized Anxiety Disorder"
+      "Generalized Anxiety Disorder",
+      "Dissociative Identity Disorder"
     ],
     "mental": [],
     "histSeen": [
@@ -7580,7 +7706,8 @@
       "Pope_Pius_IX",
       "Louisiana",
       "Indiana",
-      "Glasgow_Subway"
+      "Glasgow_Subway",
+      "Symphony_No._9_(Dvořák)"
     ],
     "triviaTerms": [
       "the steam engine",
